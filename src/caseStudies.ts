@@ -83,8 +83,8 @@ const content: Record<Language, Record<ProjectSlug, CaseStudyContent>> = {
       quality: {
         title: "Testing and delivery",
         items: [
-          "End-to-end user journeys covered with Playwright",
-          "Alert behavior tested around targeting and cooldown conditions",
+          "Atomic database update guards against duplicate alert triggers",
+          "Unit tests for the realtime server's socket authentication",
           "Production deployment of the web application and supporting services",
           "Architecture designed for replacing or scaling individual infrastructure components",
         ],
@@ -321,8 +321,8 @@ const content: Record<Language, Record<ProjectSlug, CaseStudyContent>> = {
       quality: {
         title: "Testování a nasazení",
         items: [
-          "End-to-end uživatelské scénáře pokryté pomocí Playwright",
-          "Testování alertů se zaměřením na cílení a cooldown podmínky",
+          "Atomický zápis do databáze brání duplicitnímu spuštění alertu",
+          "Unit testy autentizace socketů v realtime serveru",
           "Produkční nasazení webové aplikace a podpůrných služeb",
           "Architektura připravená na výměnu nebo škálování jednotlivých infrastrukturních částí",
         ],
