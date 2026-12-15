@@ -24,12 +24,12 @@ const content: Record<Language, Record<ProjectSlug, CaseStudyContent>> = {
       title: "Signalist",
       eyebrow: "// Full-stack case study",
       summary:
-        "A market-monitoring application that combines real-time data, personalized alerts, asynchronous workflows, and a production-oriented full-stack architecture.",
+        "A market-monitoring application that combines real-time data, personalized alerts, asynchronous workflows, and a production-oriented full-stack architecture. It builds on the JavaScript Mastery Signalist course project, which provided the base app (authentication, search, watchlist, charts); the alert engine, realtime server, and notification workflows are my additions.",
       repositoryUrl: "https://github.com/Sipisak/stock-tracker-app",
       liveUrl: "https://stock-tracker-app-snowy.vercel.app",
       preview: "signalist",
       facts: [
-        { label: "Role", value: "Architecture & full-stack development" },
+        { label: "Role", value: "Extended a course project: alert engine, realtime server, Microsoft SSO" },
         { label: "Scope", value: "Real-time data, alerts, auth, workflows" },
         { label: "Status", value: "Deployed application" },
       ],
@@ -262,12 +262,12 @@ const content: Record<Language, Record<ProjectSlug, CaseStudyContent>> = {
       title: "Signalist",
       eyebrow: "// Full-stack případová studie",
       summary:
-        "Aplikace pro sledování trhů, která propojuje realtime data, personalizované alerty, asynchronní workflow a produkčně orientovanou full-stack architekturu.",
+        "Aplikace pro sledování trhů, která propojuje realtime data, personalizované alerty, asynchronní workflow a produkčně orientovanou full-stack architekturu. Staví na kurzovém projektu Signalist od JavaScript Mastery, který dal základ aplikace (autentizace, vyhledávání, watchlist, grafy); alert engine, realtime server a notifikační workflow jsou moje rozšíření.",
       repositoryUrl: "https://github.com/Sipisak/stock-tracker-app",
       liveUrl: "https://stock-tracker-app-snowy.vercel.app",
       preview: "signalist",
       facts: [
-        { label: "Role", value: "Architektura a full-stack vývoj" },
+        { label: "Role", value: "Rozšíření kurzového projektu: alert engine, realtime server, Microsoft SSO" },
         { label: "Rozsah", value: "Realtime data, alerty, autentizace, workflow" },
         { label: "Stav", value: "Nasazená aplikace" },
       ],

@@ -115,13 +115,13 @@ export const translations = {
       caseStudy: "View case study",
       signalist: {
         description:
-          "A full-stack market monitoring platform with real-time data, personalized alerts, event-driven workflows, and AI-generated summaries.",
+          "A market monitoring app that extends the JavaScript Mastery Signalist course project with a realtime alert engine, a WebSocket server, event-driven notifications, and Microsoft sign-in.",
         highlights: [
           "Real-time market data and WebSocket updates",
           "Personalized watchlists and targeted price alerts",
           "Event-driven background workflows via Inngest",
           "Alert cooldown handling to prevent notification floods",
-          "Authentication, testing, and production deployment",
+          "Microsoft 365 sign-in and production deployment",
         ],
       },
       invoice: {
@@ -271,13 +271,13 @@ export const translations = {
       caseStudy: "Zobrazit případovou studii",
       signalist: {
         description:
-          "Full-stack platforma pro sledování trhů s realtime daty, personalizovanými alerty, event-driven workflow a souhrny generovanými pomocí AI.",
+          "Aplikace pro sledování trhů, která rozšiřuje kurzový projekt Signalist od JavaScript Mastery o realtime alert engine, WebSocket server, event-driven notifikace a přihlášení přes Microsoft.",
         highlights: [
           "Realtime tržní data a aktualizace přes WebSocket",
           "Personalizované watchlisty a cílené cenové alerty",
           "Asynchronní event-driven workflow přes Inngest",
           "Cooldown alertů proti zahlcení notifikacemi",
-          "Autentizace, testování a produkční nasazení",
+          "Přihlášení přes Microsoft 365 a produkční nasazení",
         ],
       },
       invoice: {
